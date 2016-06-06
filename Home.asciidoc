@@ -1,4 +1,8 @@
 Welcome to the CourseraMaterial wiki!
-Pantalla de Registro de Contacto (https://github.com/joel19/CourseraMaterial/blob/master/Confirmar%20contacto.png)
+Pantalla de Confirmación de datos(https://github.com/joel19/CourseraMaterial/blob/master/Confirmar%20contacto.png)
 
-image::https://github.com/joel19/CourseraMaterial/blob/master/Datepicker.png[Pantalla del DatePicker]
+Pantalla del DatePicker (https://github.com/joel19/CourseraMaterial/blob/master/Datepicker.png)
+
+Pantalla de la edición de los datos (https://github.com/joel19/CourseraMaterial/blob/master/Editar%20Contacto.png)
+
+Pantalla del envío de los datos (https://github.com/joel19/CourseraMaterial/blob/master/Envio%20de%20contacto.png)
